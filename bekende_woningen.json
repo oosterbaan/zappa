@@ -31,14 +31,6 @@
     "url": "https://www.123wonen.nl/huur/amersfoort/eengezinswoning/lofoten-2520-10",
     "last_seen": "2026-07-09T10:05:00.345483"
   },
-  "https://www.pararius.nl/appartement-te-huur/leusden/d9326447/burgemeester-van-der-postlaan": {
-    "bron": "c",
-    "adres": "Appartement Burgemeester van der Postlaan",
-    "stad": "3833 VT Leusden (Hamershof)",
-    "prijs": "€ 1.950 per maand",
-    "url": "https://www.pararius.nl/appartement-te-huur/leusden/d9326447/burgemeester-van-der-postlaan",
-    "last_seen": "2026-06-23T10:54:56.346347"
-  },
   "https://www.pararius.nl/appartement-te-huur/amersfoort/58bc2fd3/huijgenslaan": {
     "bron": "c",
     "adres": "Appartement Huijgenslaan",
@@ -46,14 +38,6 @@
     "prijs": "€ 1.750 per maandTransparantMeer informatie",
     "url": "https://www.pararius.nl/appartement-te-huur/amersfoort/58bc2fd3/huijgenslaan",
     "last_seen": "2026-06-24T10:40:06.855244"
-  },
-  "https://www.domica.nl/woning/amersfoort-huijgenslaan-H106832262": {
-    "bron": "d",
-    "adres": "Huijgenslaan",
-    "stad": "3818WB Amersfoort",
-    "prijs": "€1.775 per maand",
-    "url": "https://www.domica.nl/woning/amersfoort-huijgenslaan-H106832262",
-    "last_seen": "2026-06-23T11:45:28.261329"
   },
   "https://govaert.nl/woningen/sara-burgerhartsingel-349-amersfoort-9370851878fd8e49b34bbb87d8cceba4ee6c84": {
     "bron": "b",
@@ -110,22 +94,6 @@
     "prijs": "1.995 per maand",
     "url": "https://govaert.nl/woningen/breestraat-52-a-amersfoort-937085f144e94bf22646839d942d35712d462a/",
     "last_seen": "2026-07-03T13:29:01.567217"
-  },
-  "https://www.domica.nl/woning/amersfoort-prins-willem-alexanderlaan-H106832266": {
-    "bron": "d",
-    "adres": "Prins Willem-Alexanderlaan",
-    "stad": "3818ZM Amersfoort",
-    "prijs": "€1.850 per maand",
-    "url": "https://www.domica.nl/woning/amersfoort-prins-willem-alexanderlaan-H106832266",
-    "last_seen": "2026-06-23T11:45:28.261329"
-  },
-  "https://www.pararius.nl/appartement-te-huur/amersfoort/aafca66b/prins-willem-alexanderlaan": {
-    "bron": "c",
-    "adres": "Appartement Prins Willem-Alexanderlaan",
-    "stad": "3818 ZM Amersfoort (Oranjebuurt)",
-    "prijs": "€ 1.750 per maandTransparantMeer informatie",
-    "url": "https://www.pararius.nl/appartement-te-huur/amersfoort/aafca66b/prins-willem-alexanderlaan",
-    "last_seen": "2026-06-23T10:54:56.346347"
   },
   "https://nederwoon.nl/huurwoning/amersfoort/38299/appartement-hogeweg": {
     "bron": "g",
@@ -1029,7 +997,7 @@
     "stad": "Amersfoort",
     "prijs": "2010,-",
     "url": "https://www.vesteda.com/nl/huurwoningen-amersfoort/zeven-provincien/grote-koppel-21-amersfoort-8058",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.vesteda.com/nl/huurwoningen-amersfoort/zeven-provincien/drapiersgilde-61-amersfoort-5461": {
     "bron": "a",
@@ -1205,7 +1173,7 @@
     "stad": "Amersfoort",
     "prijs": "2.495 per maand",
     "url": "https://govaert.nl/woningen/stadsring-51-b-amersfoort-93708570fdec3b014a40c19aba20a49e8419c0/",
-    "last_seen": "2026-12-20T00:06:51.104815"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.vesteda.com/nl/huurwoningen-amersfoort/zicht-op-amersfoort-laagbouw/zeeuwsestraat-41-amersfoort-20028": {
     "bron": "a",
@@ -1229,7 +1197,7 @@
     "stad": "Amersfoort",
     "prijs": "1.950,- p/mnd",
     "url": "https://www.123wonen.nl/huur/amersfoort/eengezinswoning/triangelstraat-2543-10",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.pararius.nl/appartement-te-huur/amersfoort/3d48b815/surinamelaan": {
     "bron": "c",
@@ -1413,7 +1381,7 @@
     "stad": "Amersfoort",
     "prijs": "1.995 per maand",
     "url": "https://govaert.nl/woningen/de-bosuil-78-amersfoort-937085225472a6d4104797884723634070b89b/",
-    "last_seen": "2026-12-20T00:06:51.104815"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.domica.nl/woning/amersfoort-baak-van-herkingen-H106832293": {
     "bron": "d",
@@ -1477,7 +1445,7 @@
     "stad": "Amersfoort",
     "prijs": "",
     "url": "https://nederwoon.nl/huurwoning/amersfoort/39000/appartement-hogeweg",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://nederwoon.nl/huurwoning/amersfoort/39001/appartement-hogeweg": {
     "bron": "g",
@@ -1485,7 +1453,7 @@
     "stad": "Amersfoort",
     "prijs": "",
     "url": "https://nederwoon.nl/huurwoning/amersfoort/39001/appartement-hogeweg",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://nederwoon.nl/huurwoning/amersfoort/39045/appartement-hogeweg": {
     "bron": "g",
@@ -1493,7 +1461,7 @@
     "stad": "Amersfoort",
     "prijs": "",
     "url": "https://nederwoon.nl/huurwoning/amersfoort/39045/appartement-hogeweg",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://nederwoon.nl/huurwoning/amersfoort/39077/appartement-hogeweg": {
     "bron": "g",
@@ -1501,7 +1469,7 @@
     "stad": "Amersfoort",
     "prijs": "",
     "url": "https://nederwoon.nl/huurwoning/amersfoort/39077/appartement-hogeweg",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.domica.nl/woning/amersfoort-piet-mondriaanlaan-H106832296": {
     "bron": "d",
@@ -1517,7 +1485,7 @@
     "stad": "Amersfoort",
     "prijs": "1965,-",
     "url": "https://www.vesteda.com/nl/huurwoningen-amersfoort/zeven-provincien/drapiersgilde-57-amersfoort-5421",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.vesteda.com/nl/huurwoningen-amersfoort/zicht-op-amersfoort-laagbouw/zeeuwsestraat-115-amersfoort-19800": {
     "bron": "a",
@@ -1525,7 +1493,7 @@
     "stad": "Amersfoort",
     "prijs": "1607,-",
     "url": "https://www.vesteda.com/nl/huurwoningen-amersfoort/zicht-op-amersfoort-laagbouw/zeeuwsestraat-115-amersfoort-19800",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.vesteda.com/nl/huurwoningen-amersfoort/zicht-op-amersfoort-laagbouw/zeeuwsestraat-53-amersfoort-21360": {
     "bron": "a",
@@ -1533,7 +1501,7 @@
     "stad": "Amersfoort",
     "prijs": "1607,-",
     "url": "https://www.vesteda.com/nl/huurwoningen-amersfoort/zicht-op-amersfoort-laagbouw/zeeuwsestraat-53-amersfoort-21360",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.domica.nl/woning/amersfoort-achter-de-arnhemse-poortwal-H106831463": {
     "bron": "d",
@@ -1613,7 +1581,7 @@
     "stad": "Amersfoort",
     "prijs": "",
     "url": "https://nederwoon.nl/huurwoning/amersfoort/39108/appartement-hogeweg",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://nederwoon.nl/huurwoning/amersfoort/39109/appartement-hogeweg": {
     "bron": "g",
@@ -1621,7 +1589,7 @@
     "stad": "Amersfoort",
     "prijs": "",
     "url": "https://nederwoon.nl/huurwoning/amersfoort/39109/appartement-hogeweg",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.domica.nl/woning/amersfoort-zeelt-H106832164": {
     "bron": "d",
@@ -1629,7 +1597,7 @@
     "stad": "3824JD Amersfoort",
     "prijs": "€2.095 per maand",
     "url": "https://www.domica.nl/woning/amersfoort-zeelt-H106832164",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.pararius.nl/huis-te-huur/amersfoort/93a221de/zeelt": {
     "bron": "c",
@@ -1653,7 +1621,7 @@
     "stad": "Amersfoort",
     "prijs": "1720,-",
     "url": "https://www.vesteda.com/nl/huurwoningen-amersfoort/zicht-op-amersfoort-hoogbouw/amsterdamseweg-8h-amersfoort-6646",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   },
   "https://www.123wonen.nl/huur/amersfoort/hoekwoning/emminkhuizerberg-2550-10": {
     "bron": "e",
@@ -1661,6 +1629,6 @@
     "stad": "Amersfoort",
     "prijs": "1.995,- p/mnd",
     "url": "https://www.123wonen.nl/huur/amersfoort/hoekwoning/emminkhuizerberg-2550-10",
-    "last_seen": "2026-12-20T01:04:52.954914"
+    "last_seen": "2026-12-20T12:22:15.058401"
   }
 }
